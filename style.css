@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(145deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+  font-family: "JetBrains Mono", "SF Mono", monospace;
+  color: #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 900px;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.controls select {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #3d3d5c;
+  background: #252538;
+  color: #e8e8e8;
+  font: inherit;
+  cursor: pointer;
+}
+
+.controls select:focus {
+  outline: none;
+  border-color: #6c5ce7;
+}
+
+.controls button {
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  border: none;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.controls button:hover {
+  transform: translateY(-1px);
+}
+
+.controls button:active {
+  transform: translateY(0);
+}
+
+#sortBtn {
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  color: #0f0f1a;
+}
+
+#sortBtn:hover {
+  box-shadow: 0 4px 20px rgba(108, 92, 231, 0.5);
+}
+
+#sortBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+#shuffleBtn {
+  background: #252538;
+  color: #a29bfe;
+  border: 1px solid #3d3d5c;
+}
+
+#shuffleBtn:hover {
+  box-shadow: 0 4px 16px rgba(162, 155, 254, 0.2);
+}
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  height: 320px;
+  min-height: 320px;
+  padding: 1rem;
+  background: rgba(22, 22, 40, 0.6);
+  border-radius: 12px;
+  border: 1px solid #2d2d44;
+}
+
+.bar {
+  flex: 1;
+  min-width: 12px;
+  max-width: 32px;
+  background: linear-gradient(180deg, #6c5ce7 0%, #5b4cdb 100%);
+  border-radius: 6px 6px 0 0;
+  transition: height 0.2s ease, background 0.15s ease;
+}
+
+.bar.compare {
+  background: linear-gradient(180deg, #fd79a8 0%, #e84393 100%);
+}
+
+.bar.swap {
+  background: linear-gradient(180deg, #00cec9 0%, #00b894 100%);
+}
+
+.bar.sorted {
+  background: linear-gradient(180deg, #55efc4 0%, #00b894 100%);
+}
